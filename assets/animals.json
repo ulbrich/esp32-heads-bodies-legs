@@ -1,0 +1,45 @@
+{
+  "comment": "The 10 animals in knob order. name is for the tools and docs only: the game shows no text, so it needs no translation.",
+  "animals": [
+    {
+      "id": "lion",
+      "name": "Lion"
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant"
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin"
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe"
+    },
+    {
+      "id": "frog",
+      "name": "Frog"
+    },
+    {
+      "id": "owl",
+      "name": "Owl"
+    },
+    {
+      "id": "crocodile",
+      "name": "Crocodile"
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo"
+    },
+    {
+      "id": "bear",
+      "name": "Bear"
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus"
+    }
+  ]
+}

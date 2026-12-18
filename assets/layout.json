@@ -1,0 +1,19 @@
+{
+  "comment": "Shared geometry of every figure, in pixels of the 360x360 round display. Each part image is a 360x360 PNG, transparent outside its band. At a seam a part must be exactly as wide as the seam (an outline of up to 4 px on each side is fine) for seam_depth rows, so every head fits every body and every body every pair of legs. Nothing may lie farther than safe_radius from the centre (the round screen's edge); the selection arcs are drawn on top. Head and body may hang up to overhang rows below their seam beside the seam span (hands, wing tips); they are drawn over the part below.",
+  "canvas": 360,
+  "bands": {
+    "head": [18, 128],
+    "body": [128, 238],
+    "legs": [238, 346]
+  },
+  "seams": {
+    "neck": {"y": 128, "x": [160, 200]},
+    "hip": {"y": 238, "x": [140, 220]}
+  },
+  "seam_depth": 4,
+  "safe_radius": 180,
+  "overhang": 40,
+  "outline_slack": 4,
+  "background": "#f2e8d5",
+  "outline": "#2a1f1a"
+}

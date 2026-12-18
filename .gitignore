@@ -1,0 +1,27 @@
+# ESP-IDF build output and fetched components
+build/
+managed_components/
+# generated from sdkconfig.defaults on the first build
+sdkconfig
+sdkconfig.old
+
+# generated from assets/ by tools/pack_parts.py
+firmware/main/parts.bin
+firmware/main/parts_gen.h
+
+# the OpenRouter key and generated pictures (tools/generate.py)
+.secrets/
+generated/
+
+# previews and screenshots (the part images in assets/parts/ are sources and are committed)
+preview/
+*.png
+!assets/parts/*.png
+# the style reference that tools/generate.py attaches to every request
+!assets/style/*.png
+
+.DS_Store
+__pycache__/
+.vscode/
+.idea/
+*.swp
